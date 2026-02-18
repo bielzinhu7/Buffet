@@ -1,0 +1,17 @@
+{
+  "name": "buffet-crm-server",
+  "version": "1.0.0",
+  "description": "API CRM Buffet com Express e SQLite",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}

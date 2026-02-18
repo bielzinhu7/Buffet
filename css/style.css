@@ -1,0 +1,41 @@
+body {
+  background: #f8f9fa;
+}
+
+.kanban-wrapper {
+  overflow-x: auto;
+  padding-bottom: 1rem;
+}
+
+.kanban-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(260px, 1fr));
+  gap: 1rem;
+  min-width: 1200px;
+}
+
+.kanban-coluna {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  min-height: 250px;
+  border: 1px solid #e9ecef;
+}
+
+.kanban-dropzone {
+  min-height: 160px;
+}
+
+.kanban-card {
+  cursor: grab;
+  transition: transform 0.15s ease;
+}
+
+.kanban-card:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
